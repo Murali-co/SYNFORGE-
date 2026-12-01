@@ -1,0 +1,4 @@
+﻿mode,requested,attempted,accepted,rejected,errors,acceptance_rate,reference_supported_provisional,unverified_accepted,independently_verified,duplicate_rejections,distinct_2,mean_critic_score,input_tokens,output_tokens,latency_seconds,folder
+single_prompt,5,6,5,1,0,0.8333,0,5,0,0,0.7526,,1536,748,16.918,C:\PES_University\pes-sem-5\Prompt_engineering\Syn_FORGE\data\output\20261117T163733_single_prompt_7ee5f2
+generator_only,5,6,5,1,0,0.8333,0,5,0,1,0.9558,,2149,472,7.622,C:\PES_University\pes-sem-5\Prompt_engineering\Syn_FORGE\data\output\20261117T163741_generator_only_559b2a
+full,5,10,5,3,2,0.5,0,5,0,0,0.9203,70.0,12327,2849,230.431,C:\PES_University\pes-sem-5\Prompt_engineering\Syn_FORGE\data\output\20261117T164131_full_d59235

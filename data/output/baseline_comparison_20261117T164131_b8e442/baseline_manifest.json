@@ -1,0 +1,87 @@
+{
+  "created_utc": "2026-11-17T16:41:31.905861+00:00",
+  "request": {
+    "domain": "automotive diagnostics",
+    "topic": "OBD-II codes and diagnostic reasoning",
+    "difficulty": "mixed",
+    "count": 5,
+    "mode": "full",
+    "threshold": 70.0,
+    "max_revisions": 2,
+    "require_reference": false,
+    "max_candidates": 10
+  },
+  "seed_count": 8,
+  "reference_count": 8,
+  "modes": [
+    "single_prompt",
+    "generator_only",
+    "full"
+  ],
+  "method_note": "Same domain, topic, target, attempt budget, seed ordering and reference list. Pipeline behavior changes by mode.",
+  "limitations": [
+    "Model sampling and retries may differ, so this is a controlled configuration comparison, not identical generated samples.",
+    "Acceptance is not independent factual accuracy.",
+    "Only full mode runs the AI critic; blank scores for other modes are not zeros.",
+    "URL and reviewed reference metadata were not independently fetched or verified by this run."
+  ],
+  "summary": [
+    {
+      "mode": "single_prompt",
+      "requested": 5,
+      "attempted": 6,
+      "accepted": 5,
+      "rejected": 1,
+      "errors": 0,
+      "acceptance_rate": 0.8333,
+      "reference_supported_provisional": 0,
+      "unverified_accepted": 5,
+      "independently_verified": 0,
+      "duplicate_rejections": 0,
+      "distinct_2": 0.7526,
+      "mean_critic_score": null,
+      "input_tokens": 1536,
+      "output_tokens": 748,
+      "latency_seconds": 16.918,
+      "folder": "C:\\PES_University\\pes-sem-5\\Prompt_engineering\\Syn_FORGE\\data\\output\\20261117T163733_single_prompt_7ee5f2"
+    },
+    {
+      "mode": "generator_only",
+      "requested": 5,
+      "attempted": 6,
+      "accepted": 5,
+      "rejected": 1,
+      "errors": 0,
+      "acceptance_rate": 0.8333,
+      "reference_supported_provisional": 0,
+      "unverified_accepted": 5,
+      "independently_verified": 0,
+      "duplicate_rejections": 1,
+      "distinct_2": 0.9558,
+      "mean_critic_score": null,
+      "input_tokens": 2149,
+      "output_tokens": 472,
+      "latency_seconds": 7.622,
+      "folder": "C:\\PES_University\\pes-sem-5\\Prompt_engineering\\Syn_FORGE\\data\\output\\20261117T163741_generator_only_559b2a"
+    },
+    {
+      "mode": "full",
+      "requested": 5,
+      "attempted": 10,
+      "accepted": 5,
+      "rejected": 3,
+      "errors": 2,
+      "acceptance_rate": 0.5,
+      "reference_supported_provisional": 0,
+      "unverified_accepted": 5,
+      "independently_verified": 0,
+      "duplicate_rejections": 0,
+      "distinct_2": 0.9203,
+      "mean_critic_score": 70.0,
+      "input_tokens": 12327,
+      "output_tokens": 2849,
+      "latency_seconds": 230.431,
+      "folder": "C:\\PES_University\\pes-sem-5\\Prompt_engineering\\Syn_FORGE\\data\\output\\20261117T164131_full_d59235"
+    }
+  ]
+}

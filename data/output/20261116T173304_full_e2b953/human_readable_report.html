@@ -1,0 +1,183 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SynForge Dataset Report</title>
+<style>body{font:16px/1.6 system-ui,Arial,sans-serif;max-width:1000px;
+margin:32px auto;padding:0 18px;background:#f8fafc;color:#0f172a}
+.card{background:white;border:1px solid #e2e8f0;border-radius:14px;
+padding:20px;margin:15px 0;box-shadow:0 2px 6px #00000008}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.num{font-size:26px;font-weight:750;color:#1d4ed8}.small{color:#475569}
+h1,h2{letter-spacing:-.02em}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.answer{white-space:pre-wrap;overflow-wrap:anywhere}</style></head><body>
+<h1>SynForge — Dataset Report</h1>
+<p class="small">Synthetic data generation audit · Unverified content is not ground truth</p>
+<h2>Run summary</h2><div class="grid">
+<div class="card"><div class="small">Attempted</div><div class="num">12</div></div>
+<div class="card"><div class="small">Accepted</div><div class="num">9</div></div>
+<div class="card"><div class="small">Rejected</div><div class="num">0</div></div>
+<div class="card"><div class="small">Errors</div><div class="num">3</div></div>
+<div class="card"><div class="small">Acceptance</div><div class="num">75.0%</div></div>
+<div class="card"><div class="small">Critic score</div><div class="num">81.11</div></div>
+</div><p><b>Independent accuracy:</b> Not measured unless separately reviewed.</p>
+<h2>Accepted records</h2>
+<div class="card">
+<h3>candidate_0001 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does a P0420 code indicate in a vehicle?</p>
+<b>Answer / response</b><p class="answer">P0420 is a catalytic converter system efficiency below threshold code, meaning the vehicle&#x27;s onboard emissions control system has detected a decrease in catalytic converter efficiency.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 100.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> Response does not contain reference wording for P0420: catalyst system efficiency below threshold; this is insufficient evidence, not proof of contradiction.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0002 · accept</h3>
+<b>Question / instruction</b><p class="answer">A vehicle equipped with an oxygen sensor fails to go into the limp mode when the oxygen sensor is faulty, what might be the cause of this failure?</p>
+<b>Answer / response</b><p class="answer">The oxygen sensor may not be sending a valid signal to the vehicle&#x27;s engine control module, preventing the limp mode from engaging.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 75.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> No deterministic domain check for this sample. Human factual review required. | Unsupported claim: &#x27;limp mode&#x27; is not a standard term in the automotive industry. | Lack of specific details: The response does not provide information about the type of oxygen sensor or the specific symptoms exhibited by the vehicle. | The oxygen sensor may not be sending a valid signal to the vehicle&#x27;s engine control module, preventing the normal operation of the oxygen sensor failure detection system, which is typically referred to as &#x27;limp mode&#x27; in the automotive industry. Further investigation is needed to determine the specific cause, such as the type of oxygen sensor installed and the symptoms exhibited by the vehicle.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0003 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does P0171 indicate in an OBD-II system?</p>
+<b>Answer / response</b><p class="answer">P0171 indicates a rich mix condition, typically due to a lean fuel mixture, which may be caused by a faulty oxygen sensor, mass airflow sensor, or fuel pressure issue.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 75.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 1</p>
+<p><b>Review Notes:</b> Response does not contain reference wording for P0171: system too lean; this is insufficient evidence, not proof of contradiction. | Unsupported specific claim: &#x27;rich mix condition&#x27; is not a standard OBD-II term. | Unqualified vehicle diagnosis: &#x27;fuel pressure issue&#x27; is not a specific enough diagnosis.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0004 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does a P0138 code indicate on bank 1, sensor 2, and what possible causes might be suspected by a technician?,</p>
+<b>Answer / response</b><p class="answer">P0138 generally means oxygen sensor circuit high voltage (bank 1 sensor 2). Possible causes include faulty or dirty oxygen sensor, loose or corroded sensor connector, or a malfunctioning engine control module (ECM). Recommended actions include inspecting and cleaning the sensor, checking the connector for damage or corrosion, and resetting the engine control module if necessary.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 80.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 1</p>
+<p><b>Review Notes:</b> Matched provisional reference text, but reference was not independently reviewed. | Unsupported specific claim: &#x27;loose or corroded sensor connector&#x27; may not be a common cause of P0138 code. | Unqualified vehicle diagnosis: &#x27;malfunctioning engine control module (ECM)&#x27; may not be a direct cause of P0138 code without further testing. | More detailed explanation of possible causes and recommended actions would improve the response.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0005 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does P0135 indicate in terms of oxygen sensor performance and how can this be distinguished from a mass airflow sensor issue?</p>
+<b>Answer / response</b><p class="answer">P0135 indicates an oxygen sensor heater circuit malfunction (bank 1 sensor 1). This is different from a mass airflow sensor issue, which would be indicated by a different code.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 80.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> Matched provisional reference text, but reference was not independently reviewed. | The response does not provide a clear distinction between the symptoms of a malfunctioning oxygen sensor and a mass airflow sensor issue. | The response does not provide a clear explanation of how to distinguish between the two issues. | Provide more detail on the symptoms and diagnostic steps to distinguish between oxygen sensor and mass airflow sensor issues.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0006 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does the OBD-II code P0133 indicate in a vehicle with a suspected catalytic converter problem?</p>
+<b>Answer / response</b><p class="answer">P0133 indicates a catalytic converter efficiency below threshold, possibly due to poor fuel quality or catalyst degradation.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 75.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 1</p>
+<p><b>Review Notes:</b> No reference entry found for P0133. | Unsupported claim: &#x27;possibly due to poor fuel quality&#x27; as a common cause for P0133 without further explanation. | Lack of specificity: the response does not provide a clear threshold for &#x27;below threshold&#x27;.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0007 · accept</h3>
+<b>Question / instruction</b><p class="answer">What is the meaning of the P030D code in the OBD-II system?</p>
+<b>Answer / response</b><p class="answer">P030D indicates a cylinder-specific misfire in cylinder 4. This code is a more specific variant of the P0300 code, indicating a general misfire across all cylinders, but with a specific misfire detected in cylinder 4.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 90.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 1</p>
+<p><b>Review Notes:</b> No deterministic domain check for this sample. Human factual review required. | The P030D code is a more specific variant of the P0300 code, indicating a general misfire across all cylinders, but with a specific misfire detected in cylinder 4. | This code is a more specific variant of the P0300 code, indicating a general misfire across all cylinders, but with a specific misfire detected in cylinder 4.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0008 · accept</h3>
+<b>Question / instruction</b><p class="answer">What is the meaning of the P0420 code in the context of emissions system performance?</p>
+<b>Answer / response</b><p class="answer">P0420 generally indicates catalyst system efficiency below threshold (bank 1). Multiple causes are possible.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 75.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> Matched provisional reference text, but reference was not independently reviewed. | Unsupported specific claim: &#x27;catalyst system efficiency below threshold&#x27; is not a standard definition. | Unqualified vehicle diagnosis: &#x27;bank 1&#x27; is not a standard unit of measurement.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0009 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does P0171 indicate about the fuel system of a vehicle?</p>
+<b>Answer / response</b><p class="answer">P0171 generally indicates system too lean (bank 1), not a definitive failed sensor diagnosis.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 80.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> Matched provisional reference text, but reference was not independently reviewed. | The response does not provide a definitive failed sensor diagnosis. | The response does not provide a clear indication of the specific component causing the lean condition. | The response does not provide a clear indication of the cause of the lean condition in bank 1. | The response does not provide a clear indication of the fuel system issue. | A more accurate response would provide a clear indication of the specific component causing the lean condition or a more definitive diagnosis.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<h2>Rejected and errored records</h2>
+<div class="card">
+<h3>candidate_0001 · error</h3>
+<b>Question / instruction</b><p class="answer">Not available</p>
+<b>Answer / response</b><p class="answer">Not available</p>
+<p><b>Difficulty:</b> N/A</p>
+<p><b>Quality Score:</b> N/A</p>
+<p><b>Verification Status:</b> not_assessed</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> APITimeoutError: Request timed out.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0002 · error</h3>
+<b>Question / instruction</b><p class="answer">Not available</p>
+<b>Answer / response</b><p class="answer">Not available</p>
+<p><b>Difficulty:</b> N/A</p>
+<p><b>Quality Score:</b> N/A</p>
+<p><b>Verification Status:</b> not_assessed</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> APITimeoutError: Request timed out.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0003 · error</h3>
+<b>Question / instruction</b><p class="answer">Not available</p>
+<b>Answer / response</b><p class="answer">Not available</p>
+<p><b>Difficulty:</b> N/A</p>
+<p><b>Quality Score:</b> N/A</p>
+<p><b>Verification Status:</b> not_assessed</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> ValueError: Critic output invalid after 2 tries: 5 validation errors for Critique
+problems.0
+  Input should be a valid string [type=string_type, input_value={&#x27;type&#x27;: &#x27;Unsupported spe...D-II code description.&#x27;}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+problems.1
+  Input should be a valid string [type=string_type, input_value={&#x27;type&#x27;: &#x27;Lack of clarity... the underlying cause.&#x27;}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+problems.2
+  Input should be a valid string [type=string_type, input_value={&#x27;type&#x27;: &#x27;Lack of complet...ns for the P0171 code.&#x27;}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+problems.3
+  Input should be a valid string [type=string_type, input_value={&#x27;type&#x27;: &#x27;Lack of apparen...d statement for P0171.&#x27;}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+problems.4
+  Input should be a valid string [type=string_type, input_value={&#x27;type&#x27;: &#x27;Unqualified veh...underlying principles.&#x27;}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type</p>
+<p><b>Error:</b> N/A</p>
+</div>
+</body></html>

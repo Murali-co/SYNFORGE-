@@ -1,0 +1,19 @@
+﻿candidate_id,decision,instruction,response,domain,difficulty,persona,quality_score,verification_status,reference_url,revisions,review_notes,error
+candidate_0001,error,,,,,,,not_assessed,,0,APITimeoutError: Request timed out.,
+candidate_0002,error,,,,,,,not_assessed,,0,APITimeoutError: Request timed out.,
+candidate_0003,error,,,,,,,not_assessed,,0,"ValueError: Critic output invalid after 2 tries: 5 validation errors for Critique
+problems.0
+  Input should be a valid string [type=string_type, input_value={'type': 'Unsupported spe...D-II code description.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+problems.1
+  Input should be a valid string [type=string_type, input_value={'type': 'Lack of clarity... the underlying cause.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+problems.2
+  Input should be a valid string [type=string_type, input_value={'type': 'Lack of complet...ns for the P0171 code.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+problems.3
+  Input should be a valid string [type=string_type, input_value={'type': 'Lack of apparen...d statement for P0171.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type
+problems.4
+  Input should be a valid string [type=string_type, input_value={'type': 'Unqualified veh...underlying principles.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type",

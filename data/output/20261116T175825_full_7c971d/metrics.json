@@ -1,0 +1,21 @@
+{
+  "mode": "full",
+  "requested": 5,
+  "accepted": 5,
+  "attempted": 5,
+  "rejected": 0,
+  "errors": 0,
+  "acceptance_rate": 1.0,
+  "input_tokens": 8049,
+  "output_tokens": 2045,
+  "estimated_usd": null,
+  "latency_seconds": 37.07,
+  "mean_critic_score": 78.0,
+  "reference_supported": 0,
+  "distinct_2": 0.8939,
+  "duplicate_rejections": 0,
+  "cost_per_accepted_usd": null,
+  "run_utc": "2026-11-16T17:58:25.024007+00:00",
+  "accuracy": null,
+  "accuracy_note": "Independent human or ground-truth review required; AI critic scores are not accuracy."
+}

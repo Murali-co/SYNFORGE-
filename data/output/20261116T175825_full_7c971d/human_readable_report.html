@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SynForge Dataset Report</title>
+<style>body{font:16px/1.6 system-ui,Arial,sans-serif;max-width:1000px;
+margin:32px auto;padding:0 18px;background:#f8fafc;color:#0f172a}
+.card{background:white;border:1px solid #e2e8f0;border-radius:14px;
+padding:20px;margin:15px 0;box-shadow:0 2px 6px #00000008}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.num{font-size:26px;font-weight:750;color:#1d4ed8}.small{color:#475569}
+h1,h2{letter-spacing:-.02em}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.answer{white-space:pre-wrap;overflow-wrap:anywhere}</style></head><body>
+<h1>SynForge — Dataset Report</h1>
+<p class="small">Synthetic data generation audit · Unverified content is not ground truth</p>
+<h2>Run summary</h2><div class="grid">
+<div class="card"><div class="small">Attempted</div><div class="num">5</div></div>
+<div class="card"><div class="small">Accepted</div><div class="num">5</div></div>
+<div class="card"><div class="small">Rejected</div><div class="num">0</div></div>
+<div class="card"><div class="small">Errors</div><div class="num">0</div></div>
+<div class="card"><div class="small">Acceptance</div><div class="num">100.0%</div></div>
+<div class="card"><div class="small">Critic score</div><div class="num">78.0</div></div>
+</div><p><b>Independent accuracy:</b> Not measured unless separately reviewed.</p>
+<h2>Accepted records</h2>
+<div class="card">
+<h3>candidate_0001 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does the OBD-II code P0420 generally indicate regarding the catalytic converter system?</p>
+<b>Answer / response</b><p class="answer">P0420 indicates catalyst system efficiency below threshold; however, distinguish this from root-cause diagnosis as further testing is required to determine the underlying issue.</p>
+<p><b>Difficulty:</b> easy</p>
+<p><b>Quality Score:</b> 85.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 1</p>
+<p><b>Review Notes:</b> Matched provisional reference text, but reference was not independently reviewed. | The response does not provide a clear root-cause diagnosis for P0420. | The response assumes the technician is familiar with the catalytic converter system without explaining the underlying concepts.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0002 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does the P0128 OBD-II code indicate?,</p>
+<b>Answer / response</b><p class="answer">The P0128 code indicates that the engine coolant temperature is below the normal operating range.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 70.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 2</p>
+<p><b>Review Notes:</b> No reference entry found for P0128. | The P0128 code indicates that the engine coolant temperature is below the normal operating range. | (no reference provided for the specific range) | Provide a reference for the normal operating range of the engine coolant temperature.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0003 · accept</h3>
+<b>Question / instruction</b><p class="answer">The throttle position sensor is reading an incorrect throttle angle, indicating a potential issue with the sensor or the engine control module (ECM) calculation of the throttle angle. What could be causing this reading?</p>
+<b>Answer / response</b><p class="answer">The throttle position sensor&#x27;s normal operating range is between 0° and 90°. A reading outside this range, such as 0° or 180°, can indicate a fault in the sensor or a problem with the ECM&#x27;s calculation of the throttle angle. The P0505 code specifically indicates a throttle position sensor error, but it does not necessarily indicate a faulty sensor itself, as the ECM may also be calculating the throttle angle incorrectly. Possible causes include a faulty sensor, a stuck throttle position sensor, or a problem with the engine&#x27;s throttle valve actuator.</p>
+<p><b>Difficulty:</b> hard</p>
+<p><b>Quality Score:</b> 80.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 2</p>
+<p><b>Review Notes:</b> No deterministic domain check for this sample. Human factual review required. | The P0505 code does not necessarily indicate a faulty sensor itself. | The ECM&#x27;s calculation of the throttle angle is not explicitly stated as incorrect in the response.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0004 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does P0171 indicate about the fuel trim for engine bank 1?</p>
+<b>Answer / response</b><p class="answer">P0171 indicates that engine is running too rich (bank 1), not too lean as previously stated, typically due to a faulty oxygen sensor or other vacuum leak causing increased oxygen levels in the fuel mixture.</p>
+<p><b>Difficulty:</b> easy</p>
+<p><b>Quality Score:</b> 85.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> Response does not contain reference wording for P0171: system too lean; this is insufficient evidence, not proof of contradiction. | The response contains an error in the previous statement, stating the engine is running &#x27;too rich&#x27; when P0171 actually indicates it&#x27;s running &#x27;too lean&#x27;.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0005 · accept</h3>
+<b>Question / instruction</b><p class="answer">The &#x27;Check Engine&#x27; light has been illuminated for 5 minutes, and the code P0403 is stored, indicating a mass air flow sensor fault.</p>
+<b>Answer / response</b><p class="answer">The mass air flow sensor is faulty, which may be causing a problem with the engine’s air/fuel mixture. It is possible that the sensor is clogged or dirty, or that its electrical connection is poor.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 70.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 1</p>
+<p><b>Review Notes:</b> No reference entry found for P0403. | The mass air flow sensor is faulty, which may be causing a problem with the engine’s air/fuel mixture. | The sensor is clogged or dirty, or that its electrical connection is poor. | This is a general statement, not a specific diagnosis. | A more specific diagnosis would be helpful.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<h2>Rejected and errored records</h2>
+<p>None.</p>
+</body></html>

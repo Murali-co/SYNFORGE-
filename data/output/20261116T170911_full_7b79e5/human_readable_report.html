@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SynForge Dataset Report</title>
+<style>body{font:16px/1.6 system-ui,Arial,sans-serif;max-width:1000px;
+margin:32px auto;padding:0 18px;background:#f8fafc;color:#0f172a}
+.card{background:white;border:1px solid #e2e8f0;border-radius:14px;
+padding:20px;margin:15px 0;box-shadow:0 2px 6px #00000008}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.num{font-size:26px;font-weight:750;color:#1d4ed8}.small{color:#475569}
+h1,h2{letter-spacing:-.02em}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.answer{white-space:pre-wrap;overflow-wrap:anywhere}</style></head><body>
+<h1>SynForge — Dataset Report</h1>
+<p class="small">Synthetic data generation audit · Unverified content is not ground truth</p>
+<h2>Run summary</h2><div class="grid">
+<div class="card"><div class="small">Attempted</div><div class="num">8</div></div>
+<div class="card"><div class="small">Accepted</div><div class="num">5</div></div>
+<div class="card"><div class="small">Rejected</div><div class="num">1</div></div>
+<div class="card"><div class="small">Errors</div><div class="num">2</div></div>
+<div class="card"><div class="small">Acceptance</div><div class="num">62.5%</div></div>
+<div class="card"><div class="small">Critic score</div><div class="num">75.83</div></div>
+</div><p><b>Independent accuracy:</b> Not measured unless separately reviewed.</p>
+<h2>Accepted records</h2>
+<div class="card">
+<h3>candidate_0001 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does a cylinder 3 misfire mean and how can you distinguish it from other possible causes?</p>
+<b>Answer / response</b><p class="answer">A cylinder 3 misfire refers to a fault in engine cylinder 3. Distinguish this from other possible causes by checking for other misfires, listening for unusual engine sounds, and inspecting the engine for signs of excessive wear or damage. Possible root causes include faulty spark plugs, ignition coils, or fuel injectors, as well as engine mechanical issues such as low compression or engine overheating.</p>
+<p><b>Difficulty:</b> easy</p>
+<p><b>Quality Score:</b> 80.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 1</p>
+<p><b>Review Notes:</b> No deterministic domain check for this sample. Human factual review required.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0002 · accept</h3>
+<b>Question / instruction</b><p class="answer">What is the meaning of P0421 in the context of emissions testing?</p>
+<b>Answer / response</b><p class="answer">P0421 indicates a problem with the catalytic converter efficiency (bank 1), but the specific cause is not quantifiably defined.</p>
+<p><b>Difficulty:</b> hard</p>
+<p><b>Quality Score:</b> 80.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 1</p>
+<p><b>Review Notes:</b> No reference entry found for P0421. | The response does not provide a clear cause for the P0421 code. | The response does not specify which component of the catalytic converter is malfunctioning. | The response does not provide a quantifiable definition of &#x27;problem&#x27; for the catalytic converter efficiency.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0003 · accept</h3>
+<b>Question / instruction</b><p class="answer">What does the OBD-II code P0171 indicate and how would you troubleshoot it?</p>
+<b>Answer / response</b><p class="answer">P0171 indicates a rich air/fuel mixture, likely caused by a faulty oxygen sensor or fuel injector. To troubleshoot, first check the oxygen sensor&#x27;s voltage and resistance, then inspect the fuel injector&#x27;s cleaning and flow rate. Use a scan tool to monitor engine performance and fuel trim.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 80.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 1</p>
+<p><b>Review Notes:</b> Response does not contain reference wording for P0171: system too lean; this is insufficient evidence, not proof of contradiction. | The response does not specifically mention a faulty oxygen sensor as the most likely cause of P0171. | The response does not provide a clear explanation of how to use a scan tool to monitor engine performance and fuel trim. | Provide more specific guidance on how to troubleshoot the oxygen sensor and fuel injector, and clarify the steps for using a scan tool.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0004 · accept</h3>
+<b>Question / instruction</b><p class="answer">The P0135 code is stored in the vehicle&#x27;s onboard computer, indicating a problem with the oxygen sensor on bank 1, sensor 1. What is the specific cause of this code?</p>
+<b>Answer / response</b><p class="answer">Oxygen sensor heater circuit malfunction (bank 1 sensor 1)</p>
+<p><b>Difficulty:</b> easy</p>
+<p><b>Quality Score:</b> 80.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 2</p>
+<p><b>Review Notes:</b> Matched provisional reference text, but reference was not independently reviewed. | The P0135 code is stored in the vehicle&#x27;s onboard computer, indicating a problem with the oxygen sensor on bank 1, sensor 1. | The specific cause of this code is not clearly stated. | Oxygen sensor heater circuit malfunction (bank 1 sensor 1) is a possible cause, but not explicitly stated in the response. | The response provides a possible cause, but does not clearly state the specific cause of the P0135 code.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0005 · accept</h3>
+<b>Question / instruction</b><p class="answer">What is the purpose of the oxygen sensor in a vehicle&#x27;s exhaust system?</p>
+<b>Answer / response</b><p class="answer">The oxygen sensor provides input to the engine control module (ECM) that calculates the amount of oxygen in the exhaust gases.</p>
+<p><b>Difficulty:</b> medium</p>
+<p><b>Quality Score:</b> 75.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 2</p>
+<p><b>Review Notes:</b> No deterministic domain check for this sample. Human factual review required.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<h2>Rejected and errored records</h2>
+<div class="card">
+<h3>candidate_0001 · error</h3>
+<b>Question / instruction</b><p class="answer">Not available</p>
+<b>Answer / response</b><p class="answer">Not available</p>
+<p><b>Difficulty:</b> N/A</p>
+<p><b>Quality Score:</b> N/A</p>
+<p><b>Verification Status:</b> not_assessed</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> InternalServerError: Error code: 500 - {&#x27;error&#x27;: {&#x27;message&#x27;: &#x27;prediction aborted, token repeat limit reached&#x27;, &#x27;type&#x27;: &#x27;api_error&#x27;, &#x27;param&#x27;: None, &#x27;code&#x27;: None}}</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0002 · error</h3>
+<b>Question / instruction</b><p class="answer">Not available</p>
+<b>Answer / response</b><p class="answer">Not available</p>
+<p><b>Difficulty:</b> N/A</p>
+<p><b>Quality Score:</b> N/A</p>
+<p><b>Verification Status:</b> not_assessed</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> N/A</p>
+<p><b>Review Notes:</b> ValueError: Critic output invalid after 2 tries: 1 validation error for Critique
+problems.0
+  Input should be a valid string [type=string_type, input_value={&#x27;type&#x27;: &#x27;Unsupported spe...l pressure is too low&#x27;}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/string_type</p>
+<p><b>Error:</b> N/A</p>
+</div>
+<div class="card">
+<h3>candidate_0003 · reject</h3>
+<b>Question / instruction</b><p class="answer">What does a P0420 code indicate about the vehicle’s catalytic converter, and what is the threshold for this condition?</p>
+<b>Answer / response</b><p class="answer">P0420 generally means the catalytic converter efficiency is below the threshold, indicating a potential issue with the converter&#x27;s ability to reduce emissions. The threshold is typically 200-250 ppm (parts per million) of CO and HC combined, but this value may vary depending on the vehicle manufacturer and year.</p>
+<p><b>Difficulty:</b> hard</p>
+<p><b>Quality Score:</b> 60.0</p>
+<p><b>Verification Status:</b> unverified</p>
+<p><b>Reference Url:</b> N/A</p>
+<p><b>Revisions:</b> 2</p>
+<p><b>Review Notes:</b> Response does not contain reference wording for P0420: catalyst system efficiency below threshold; this is insufficient evidence, not proof of contradiction. | The threshold value of 200-250 ppm may vary depending on the vehicle manufacturer and year. | The statement that P0420 indicates a potential issue with the converter&#x27;s ability to reduce emissions is not entirely accurate.</p>
+<p><b>Error:</b> N/A</p>
+</div>
+</body></html>

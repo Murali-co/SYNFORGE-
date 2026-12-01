@@ -1,0 +1,50 @@
+[
+  {
+    "id": "P0301",
+    "code": "P0301",
+    "topic": "cylinder-specific misfire",
+    "fact": "P0301 generally indicates a cylinder 1 misfire. Distinguish the fault code from root-cause diagnosis."
+  },
+  {
+    "id": "P0302",
+    "code": "P0302",
+    "topic": "cylinder-specific misfire",
+    "fact": "P0302 generally indicates a cylinder 2 misfire. Do not claim that replacing one component always resolves it."
+  },
+  {
+    "id": "P0420",
+    "code": "P0420",
+    "topic": "emissions",
+    "fact": "P0420 generally indicates catalyst system efficiency below threshold (bank 1). Multiple causes are possible."
+  },
+  {
+    "id": "P0171",
+    "code": "P0171",
+    "topic": "fuel trim",
+    "fact": "P0171 generally indicates system too lean (bank 1), not a definitive failed sensor diagnosis."
+  },
+  {
+    "id": "P0442",
+    "code": "P0442",
+    "topic": "EVAP",
+    "fact": "P0442 generally indicates an evaporative emission system small leak detected."
+  },
+  {
+    "id": "P0138",
+    "code": "P0138",
+    "topic": "oxygen sensor electrical faults",
+    "fact": "P0138 generally means oxygen sensor circuit high voltage (bank 1 sensor 2). Keep the code and sensor position unchanged."
+  },
+  {
+    "id": "P0135",
+    "code": "P0135",
+    "topic": "oxygen sensor electrical faults",
+    "fact": "P0135 generally means oxygen sensor heater circuit malfunction (bank 1 sensor 1). Distinguish this from mass airflow faults."
+  },
+  {
+    "id": "P0100",
+    "code": "P0100",
+    "topic": "airflow sensor faults",
+    "fact": "P0100 generally refers to mass or volume air flow circuit malfunction, not fuel rail pressure."
+  }
+]

@@ -1,0 +1,3 @@
+Member 1
+Text generation, agent quality checks, orchestration, seeds, references and text tests.
+Extract all three ZIPs into the same project directory to restore the combined source tree. Modules are not standalone applications. Use .env.example to configure a local .env.

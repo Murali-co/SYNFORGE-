@@ -1,0 +1,9 @@
+id,expected_phrase,source_url,review_status,notes
+P0301,cylinder 1 misfire,,provisional,Illustrative seed; verify against manufacturer/service documentation before marking verified
+P0302,cylinder 2 misfire,,provisional,Illustrative seed; verify against manufacturer/service documentation before marking verified
+P0420,catalyst system efficiency below threshold,,provisional,Illustrative seed; verify against manufacturer/service documentation before marking verified
+P0171,system too lean,,provisional,Illustrative seed; verify against manufacturer/service documentation before marking verified
+P0442,small leak detected,,provisional,Illustrative seed; verify against manufacturer/service documentation before marking verified
+P0138,oxygen sensor circuit high voltage,,provisional,Check official manufacturer service documentation before marking verified
+P0135,oxygen sensor heater circuit malfunction,,provisional,Check official manufacturer service documentation before marking verified
+P0100,mass air flow circuit malfunction,,provisional,Check official manufacturer service documentation before marking verified
